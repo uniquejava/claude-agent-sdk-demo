@@ -5,13 +5,14 @@ from claude_agent_sdk import query, ClaudeAgentOptions
 load_dotenv(override=True)
 
 PROMPT = """
-Make a vanilla HTML + JS + CSS website for a Todo List. Write the code to files in the current directory, use doubao-seed.html as file name.
+Make a vanilla HTML + JS + CSS website for a Todo List. Write the code to files in the current directory, use qwen3-coder-next.html as file name.
 """
 
 
 TOOLS = ["Read", "Write", "Edit", "Bash", "Glob", "Grep", "AskUserQuestion"]
 
-# This is irrelevant, put any anthropic compatible model here
+# This is deceptive, put any anthropic required model here
+# The SDK will use ANTHROPIC_MODEL defined in .env in the end.
 # MODEL="claude-opus-4-6"
 MODEL = "claude-sonnet-4-6"
 
